@@ -41,6 +41,8 @@ Birden fazla VPN aynı anda açılabilir; her sunucu bir VPN'e bağlanabilir ve 
 - **Gruplar:** sürükleyerek sıralama, bağlantıları gruba sürükleme, her gruba simge ve renk.
 - **Arama (Ctrl+K):** bağlantıları ad, sunucu, kullanıcı veya gruba göre süzer; i/İ/ı/I harflerini aynı sayar.
 - Genel bakış sayfası, son kullanılan bağlantılar, koyu tema.
+- **İnternet IP adresim:** dışarıdaki sunucuların sizi gördüğü IP adresi sol altta görünür, tıklayınca kopyalanır. Adres
+  api.ipify.org'dan (olmazsa checkip.amazonaws.com'dan) öğrenilir; Ayarlar → Genel'den kapatılabilir.
 - Saatin yanındaki simgeden VPN'leri açıp kapatma; pencere kapatılınca bağlantılar arka planda açık kalır.
 
 ### Güvenlik
