@@ -17,6 +17,7 @@ Birden fazla VPN aynı anda açılabilir; her sunucu bir VPN'e bağlanabilir ve 
 - **Trafik grafiği:** son 60 saniyenin indirme/yükleme hızı ve toplam aktarılan veri.
 - Bölünmüş tünel, kullanıcı adı/parola ve tek kullanımlık kod (OTP) soruları, bağlantı koparsa, ağ değişince veya
   bilgisayar uyanınca otomatik yeniden bağlanma.
+- **İki adımlı doğrulama:** 2FA'lı profillerde telefondaki 6 haneli kod kendi penceresinde sorulur; kod kaydedilmez.
 - İki VPN aynı tünel ağını kullanıyorsa uyarı ve **Bu VPN'e öncelik ver** seçeneği.
 
 ### SSH, SFTP ve dosya düzenleme
